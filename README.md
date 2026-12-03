@@ -1,196 +1,91 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Muaaz%20Shaikh&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI%20Systems%20Builder%20%7C%20Full-Stack%20AI%20Engineer%20%7C%20Developer-Researcher&descAlignY=58&descSize=16" />
-</p>
+# Hi, I'm Muaaz
 
-<h3 align="center">
-  AI Intern @ Hive Pro 
-</h3>
+I'm an AI engineer who likes taking LLM systems past the demo stage and into the hands of people who depend on them.
 
-<p align="center">
-  <b>B.Tech in Computer Science & Business Systems</b> @ <b>NMIMS MPSTME</b><br>
-</p>
+Right now I'm an **ML Engineer Intern at [Peakflo](https://peakflo.co) (YC W22)**, working on agentic AI for finance operations. Before that, I spent six months at **Hive Pro**, where I built agentic systems that are in production with its Engineering and Documentation teams. I'm also studying Computer Science & Business Systems at NMIMS MPSTME, Mumbai.
 
-<p align="center">
-  <a href="https://muaazshaikh.com">
-    <img src="https://img.shields.io/badge/Portfolio-00BFA6?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/muaazshaikh12/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:muaaz5731@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+[Portfolio](https://muaazshaikh.com) · [LinkedIn](https://www.linkedin.com/in/muaazshaikh12/) · [Email](mailto:muaaz5731@gmail.com)
 
 ---
 
-## 🚀 About Me
+### Work
 
-I'm a **developer-researcher hybrid** focused on building reliable AI systems that move from prototype to production.
+**Hive Pro** · AI Engineer Intern · Jun – Nov 2026<br>
+<sub>Code is under NDA, so here's what it did rather than where it lives.</sub>
 
-- Currently working as an **AI Intern @ Hive Pro**, building production AI systems under NDA
-- Strong foundation in **machine learning, deep learning, RAG, and generative AI**
-- Hands-on with **LLMs, LangChain, LangGraph, Transformers, and agentic workflows**
-- Experienced in **full-stack AI development** across APIs, backend systems, frontend apps, and deployment
-- Interested in **AI infrastructure, system design, cybersecurity AI, developer tools, and trustworthy AI systems**
-- Currently exploring **MLOps, observability, multi-agent systems, and model optimization**
+- **AI code reviewer** used by pilot engineering teams. Parallel LangGraph agents produce severity-ranked findings with fixes; two independent verification gates keep false positives out.
+- **Documentation agent**, taken from PRD to production. Raised gap recall from 12.5% to 94% by replacing RAG with an exhaustive, cached sweep of every document in scope.
+- **Sales research agent** that sources leads, scores fit and drafts outreach, with every claim grounded in a cited source.
 
-🎯 **Goal:** Build human-centric AI products that are reliable, scalable, and genuinely useful.
-
+**Freelance** · Nov 2025 – Feb 2026
+- Multilingual **AI voice agent** for payment follow-ups, improving collection efficiency by 80%.
 
 ---
 
-## 🧩 Featured Projects
+### Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>Graphene</h3>
-      <p><b>AI-powered SOC investigation copilot</b></p>
-      <p>
-        Full-stack cybersecurity investigation platform that correlates identity,
-        network, and cloud telemetry to prioritize actionable incidents.
-      </p>
-      <p>
-        <b>Stack:</b> React, FastAPI, Neo4j, Graph Analytics, Multi-LLM Fallbacks
-      </p>
-    </td>
-    <td width="50%">
-      <h3>Lorri AI</h3>
-      <p><b>Agentic logistics optimization system</b></p>
-      <p>
-        ML and operations research platform for fleet utilization, demand prediction,
-        route optimization, and scenario simulation.
-      </p>
-      <p>
-        <b>Stack:</b> ML, OR-Tools, FastAPI, Random Forest, Optimization
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>Serene</h3>
-      <p><b>Multi-agent mental health AI assistant</b></p>
-      <p>
-        Conversational AI system with hybrid RAG, multi-layer memory, grounded
-        responses, and safety escalation logic.
-      </p>
-      <p>
-        <b>Stack:</b> LangGraph, FAISS, BM25, RAG, Safety Guardrails
-      </p>
-    </td>
-    <td width="50%">
-      <h3>Research Work</h3>
-      <p><b>Cybersecurity and legal-tech ML research</b></p>
-      <p>
-        Building data pipelines, structured datasets, and ML workflows for intrusion
-        detection and Indian legal judgment research.
-      </p>
-      <p>
-        <b>Focus:</b> Data Pipelines, ML Systems, Cybersecurity, NLP
-      </p>
-    </td>
-  </tr>
-</table>
+| Project | What it does | Built with |
+|---|---|---|
+| **Graphene** | SOC investigation copilot that correlates identity, network and cloud telemetry in a graph and explains incidents with Cypher-backed evidence | React, FastAPI, Neo4j |
+| **Lorri AI** | Logistics optimiser that lifted fleet utilisation to 94.6% using demand prediction and OR-Tools routing | scikit-learn, OR-Tools, FastAPI |
+| **Serene** | Multi-agent mental health assistant with hybrid retrieval, layered memory and safety escalation, answering in 1.2–1.5s | LangGraph, FAISS, BM25 |
+
+<!-- Turn each project name into a link to its repo or live demo -->
+
+**Research** at NMIMS: built the data pipeline over 2.8M network flows for Janus, an intrusion detection system, and pipelines that turn Indian court judgments into ML-ready datasets.
 
 ---
 
-## 🧰 Tech Stack
+### Stack
 
-### 💻 Languages
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java,c,dart&theme=dark&perline=10" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,javascript,typescript,sql,dart&theme=dark" />
-</p>
+**AI / ML**<br>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" /><br>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Anthropic_API-191919?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" />
 
-### 🧠 AI / ML
+**Backend & Frontend**<br>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,django,nodejs,nextjs,react,tailwind,flutter&theme=dark&perline=10" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" />
-  <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LangGraph-1C1C1C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-00BFA6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFD43B?style=for-the-badge&logo=huggingface&logoColor=black" />
-</p>
+**Data**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase&theme=dark" />
+<img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" />
 
-### 🌐 Backend & Frontend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,nodejs,react,nextjs,tailwind,flutter&theme=dark" />
-</p>
-
-### 🗄️ Databases & Search
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgresql,mongodb,redis,firebase&theme=dark" />
-  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" />
-  <img src="https://img.shields.io/badge/FAISS-111111?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/BM25-222222?style=for-the-badge" />
-</p>
-
-### ☁️ Cloud, DevOps & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,linux,vercel&theme=dark" />
-  <img src="https://img.shields.io/badge/GitLab%20CI/CD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache%20Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white" />
-</p>
+**Cloud & DevOps**<br>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gitlab,git,linux,vercel&theme=dark&perline=10" />
+<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
 
 ---
 
-## 🏆 Achievements
+### Hackathons
 
-- Winner - Open Paws Data Visualization Hackathon
-- Winner - ACM Semicode Coding Contest
-- First Runner-Up - KODE-IET Hackathon Finale
-- Winner - Build for Billions IndiaStack Hackathon
-- 2nd Runner-Up - Taqneeq CyberCypher 5.0
-- Runner-Up - IEEE HackXplore Hackathon
-- Runner-Up - IETE SF ACE
+| Result | Event |
+|---|---|
+| **Best Use of Tinker** (Thinking Machines Lab) | Hacktoberfest 2026 Weekend Challenge |
+| **Winner** | Think Tank 2026, NMIMS MPSTME |
+| **Winner** | Build for Billions IndiaStack Hackathon, NITK Surathkal |
+| **Winner** | Open Paws Data Visualization Hackathon |
+| **Winner** | ACM Semicode Coding Contest |
+| **1st Runner-Up** | KODE-IET Hackathon Finale |
+| **2nd Runner-Up** | Taqneeq CyberCypher 5.0 |
+| **Runner-Up** | IEEE HackXplore Hackathon |
+| **Runner-Up** | IETE SF ACE |
 
 ---
 
-## 📊 GitHub Insights
+### GitHub activity
 
 <p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=MuaazSM&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=86401"
-  />
-  <img
-    height="165"
-    src="https://streak-stats.demolab.com?user=MuaazSM&theme=tokyonight&hide_border=true&mode=daily&cache_seconds=86401"
-  />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=MuaazSM&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="160" src="https://streak-stats.demolab.com?user=MuaazSM&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=MuaazSM&theme=tokyo-night&hide_border=true"
-  />
-</p>
-
----
-
-## 🌐 Connect
-
-<p align="center">
-  <a href="https://muaazshaikh.com">
-    <img src="https://img.shields.io/badge/muaazshaikh.com-00BFA6?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/muaazshaikh12/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:muaaz5731@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/MuaazSM">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>Building AI systems that ship.</b><br>
-  <i>Turning complex ideas into reliable, intelligent software.</i>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MuaazSM&theme=tokyo-night&hide_border=true" />
 </p>
